@@ -1,0 +1,20 @@
+- converter imagens para webp
+- nav - logo, menu
+    - mudar layout completamente
+- usabilidade da interface - responsividade, rolagem
+- cadastro, login ???
+- componente cogumelo, icones, layout
+    - precedencia do tipo sobre o tipo sinonimo
+    - tratamento de imagens parece dar erro
+    - os icones devem ser corretos...
+    - nome popular vazio mostra parenteses vazios na UI
+- filtros nao funcionam?
+- habitat??
+- mostrar todos cogumelos por padrao
+- paginacao questionavel (layout) dos cogumelos
+- mostrar informacoes gerais ao inves do texto "Lista de Cogumelos" na pesquisa
+- carrossel
+- descricoes dos cogumelos
+- observacoes externas
+- referencias artigos
+- dados specieslink
