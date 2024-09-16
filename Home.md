@@ -20,3 +20,4 @@
 - fieldset da busca ruim
 - referencias artigos
 - dados specieslink
+- barra lateral nao esta intuitiva
