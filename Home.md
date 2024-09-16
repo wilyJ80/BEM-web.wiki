@@ -16,5 +16,7 @@
 - carrossel
 - descricoes dos cogumelos
 - observacoes externas
+- busca nao funciona com Enter
+- fieldset da busca ruim
 - referencias artigos
 - dados specieslink
